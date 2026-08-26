@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F8FF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@drawable/background_allfragment"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Semester 6"
+            android:textStyle="bold"
+            android:textSize="28sp"
+            android:textColor="#000000"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Computer Engineering (K Scheme)"
+            android:textSize="16sp"
+            android:layout_marginBottom="20dp"/>
+
+        <TextView
+            android:id="@+id/tvManagement"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="1. Management"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#1565C0"
+            android:padding="12dp"/>
+
+        <TextView
+            android:id="@+id/tvETI"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="2. Emerging Trends in Computer Engineering and Information Technology"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#1565C0"
+            android:padding="12dp"/>
+
+        <TextView
+            android:id="@+id/tvSoftwareTesting"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="3. Software Testing"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#1565C0"
+            android:padding="12dp"/>
+
+        <TextView
+            android:id="@+id/tvCSS"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="4. Client Side Scripting"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#1565C0"
+            android:padding="12dp"/>
+
+        <TextView
+            android:id="@+id/tvMAD"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="5. Mobile Application Development"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#1565C0"
+            android:padding="12dp"/>
+
+        <TextView
+            android:id="@+id/tvCapstone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="6. Capstone Project"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#1565C0"
+            android:padding="12dp"/>
+
+        <TextView
+            android:id="@+id/tvNIS"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="7. Network and Information Security (Elective)"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#1565C0"
+            android:padding="12dp"/>
+    </LinearLayout>
+
+</ScrollView>

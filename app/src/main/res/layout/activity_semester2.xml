@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/background_allfragment">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Semester 2"
+            android:textStyle="bold"
+            android:textSize="28sp"
+            android:textColor="#000000"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Computer Engineering (K Scheme)"
+            android:textSize="16sp"
+            android:textColor="#666666"
+            android:layout_marginBottom="20dp"/>
+
+        <TextView
+            android:id="@+id/tvMaths"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="1. Applied Mathematics"
+            android:textSize="18sp"
+            android:textColor="#1565C0"
+            android:textStyle="bold"
+            android:padding="12dp"/>
+
+        <TextView
+            android:id="@+id/tvCProgramming"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="2. Programming in C"
+            android:textSize="18sp"
+            android:textColor="#1565C0"
+            android:textStyle="bold"
+            android:padding="12dp"/>
+
+        <TextView
+            android:id="@+id/tvElectronics"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="3. Basic Electrical And Electronics"
+            android:textSize="18sp"
+            android:textColor="#1565C0"
+            android:textStyle="bold"
+            android:padding="12dp"/>
+
+        <TextView
+            android:id="@+id/tvWeb"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="4. Web Page Designing"
+            android:textSize="18sp"
+            android:textColor="#1565C0"
+            android:textStyle="bold"
+            android:padding="12dp"/>
+
+        <TextView
+            android:id="@+id/tvPCO"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="5. Professional Communication"
+            android:textSize="18sp"
+            android:textColor="#1565C0"
+            android:textStyle="bold"
+            android:padding="12dp"/>
+
+        <TextView
+            android:id="@+id/tvLinux"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="6. Linux Basics"
+            android:textSize="18sp"
+            android:textColor="#1565C0"
+            android:textStyle="bold"
+            android:padding="12dp"/>
+
+        <TextView
+            android:id="@+id/tvSocial"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="7. Social And Life Skills"
+            android:textSize="18sp"
+            android:textColor="#1565C0"
+            android:textStyle="bold"
+            android:padding="12dp"/>
+
+    </LinearLayout>
+
+</ScrollView>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "171837374925",
+    "project_id": "college-companion-2ce25",
+    "storage_bucket": "college-companion-2ce25.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:171837374925:android:487ca38fa7f0f7e47d0484",
+        "android_client_info": {
+          "package_name": "com.example.myapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCxt2_lh8l_2DAJvInkX0vh-sMp7YrPyzk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

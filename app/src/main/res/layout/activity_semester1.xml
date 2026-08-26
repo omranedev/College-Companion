@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/background_allfragment">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Semester 1"
+            android:textStyle="bold"
+            android:textSize="28sp"
+            android:textColor="#000000"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Computer Engineering (K Scheme)"
+            android:textSize="16sp"
+            android:textColor="#666666"
+            android:layout_marginBottom="20dp"/>
+
+        <TextView
+            android:id="@+id/tvMaths"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="1. Basic Mathematics"
+            android:textSize="18sp"
+            android:textColor="#1565C0"
+            android:textStyle="bold"
+            android:padding="12dp"/>
+
+        <TextView
+            android:id="@+id/tvScience"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="2. Basic Science"
+            android:textSize="18sp"
+            android:textColor="#1565C0"
+            android:textStyle="bold"
+            android:padding="12dp"/>
+
+        <TextView
+            android:id="@+id/tvCommunication"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="3. Communication Skills"
+            android:textSize="18sp"
+            android:textColor="#1565C0"
+            android:textStyle="bold"
+            android:padding="12dp"/>
+
+        <TextView
+            android:id="@+id/tvGraphics"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="4. Engineering Graphics"
+            android:textSize="18sp"
+            android:textColor="#1565C0"
+            android:textStyle="bold"
+            android:padding="12dp"/>
+
+        <TextView
+            android:id="@+id/tvICT"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="5. Fundamentals of ICT"
+            android:textSize="18sp"
+            android:textColor="#1565C0"
+            android:textStyle="bold"
+            android:padding="12dp"/>
+
+        <TextView
+            android:id="@+id/tvWorkshop"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="6. Workshop Practice"
+            android:textSize="18sp"
+            android:textColor="#1565C0"
+            android:textStyle="bold"
+            android:padding="12dp"/>
+
+        <TextView
+            android:id="@+id/tvYoga"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="7. Yoga and Meditation"
+            android:textSize="18sp"
+            android:textColor="#1565C0"
+            android:textStyle="bold"
+            android:padding="12dp"/>
+
+    </LinearLayout>
+
+</ScrollView>

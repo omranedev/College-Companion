@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F8FF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@drawable/background_allfragment"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Semester 5"
+            android:textStyle="bold"
+            android:textSize="28sp"
+            android:textColor="#000000"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Computer Engineering (K Scheme)"
+            android:textSize="16sp"
+            android:layout_marginBottom="20dp"/>
+
+        <TextView
+            android:id="@+id/tvOS"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="1. Operating System"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#1565C0"
+            android:padding="12dp"/>
+
+        <TextView
+            android:id="@+id/tvSTE"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="2. Software Engineering"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#1565C0"
+            android:padding="12dp"/>
+
+        <TextView
+            android:id="@+id/tvENDS"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="3. Entrepreneurship Development and Startups"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#1565C0"
+            android:padding="12dp"/>
+
+        <TextView
+            android:id="@+id/tvSPI"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="4. Seminar and Project Initiation Course"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#1565C0"
+            android:padding="12dp"/>
+
+        <TextView
+            android:id="@+id/tvInternship"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="5. Internship (12 Weeks)"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#1565C0"
+            android:padding="12dp"/>
+
+        <TextView
+            android:id="@+id/tvACN"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="6. Advanced Computer Network (Elective)"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#1565C0"
+            android:padding="12dp"/>
+    </LinearLayout>
+
+</ScrollView>

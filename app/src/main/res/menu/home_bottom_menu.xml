@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/bottomMenuHome"
+        android:title="Home"
+        app:showAsAction="always"
+        android:icon="@drawable/icon_home"
+        />
+
+    <item
+        android:id="@+id/bottomMenuCourses"
+        android:title="Courses"
+        app:showAsAction="always"
+        android:icon="@drawable/icon_courses" />
+
+    <item
+        android:id="@+id/bottomMenuQRScanner"
+        android:title="Material"
+        app:showAsAction="always"
+        android:icon="@drawable/scanner" />
+
+    <item
+        android:id="@+id/bottomMenuResults"
+        android:title="Results"
+        app:showAsAction="always"
+        android:icon="@drawable/icon_results" />
+
+
+    <item
+        android:id="@+id/bottomMenuEntertainment"
+        android:title="Entertainment"
+        app:showAsAction="always"
+        android:icon="@drawable/entertainment" />
+
+</menu>

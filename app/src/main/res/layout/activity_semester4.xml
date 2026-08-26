@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F8FF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@drawable/background_allfragment"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Semester 4"
+            android:textStyle="bold"
+            android:textSize="28sp"
+            android:textColor="#000000"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Computer Engineering (K Scheme)"
+            android:textSize="16sp"
+            android:textColor="#666666"
+            android:layout_marginBottom="20dp"/>
+
+        <TextView
+            android:id="@+id/tvJava"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="1. Java Programming"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#1565C0"
+            android:padding="12dp"/>
+
+        <TextView
+            android:id="@+id/tvDCN"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="2. Data Communication and Computer Network"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#1565C0"
+            android:padding="12dp"/>
+
+        <TextView
+            android:id="@+id/tvMicroprocessor"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="3. Microprocessor Programming"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#1565C0"
+            android:padding="12dp"/>
+
+        <TextView
+            android:id="@+id/tvPython"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="4. Python Programming"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#1565C0"
+            android:padding="12dp"/>
+
+        <TextView
+            android:id="@+id/tvUIUX"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="5. UI/UX Design"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#1565C0"
+            android:padding="12dp"/>
+
+        <TextView
+            android:id="@+id/tvEnvironment"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="6. Environmental Education and Sustainability"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#1565C0"
+            android:padding="12dp"/>
+
+    </LinearLayout>
+
+</ScrollView>
